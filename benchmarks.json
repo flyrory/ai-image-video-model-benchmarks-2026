@@ -1,0 +1,106 @@
+{
+  "testedAt": "2026-12-28",
+  "source": "https://flying.tools",
+  "interactivePages": {
+    "videoEn": "https://flying.tools/models/compare/video-models-2026",
+    "videoZh": "https://flying.tools/zh/models/compare/video-models-2026",
+    "imageEn": "https://flying.tools/models/compare/image-models-2026",
+    "imageZh": "https://flying.tools/zh/models/compare/image-models-2026"
+  },
+  "videoModels": [
+    {
+      "modelId": "muse-video-2",
+      "name": "Muse Video 2",
+      "provider": "Meta",
+      "resolution": "1280x720",
+      "durationSeconds": 5.0,
+      "nativeAudio": true,
+      "maxReferenceFrames": 1,
+      "failoverChain": ["kie", "fal"],
+      "prompt": "Slow tracking shot along a misty alpine wooden pier as gentle ripples glide across turquoise water beneath snow-dusted mountain peaks at dawn, soft wind and lapping water audio",
+      "url": "https://flying.tools/models/muse-video-2"
+    },
+    {
+      "modelId": "kling-4.5-preview",
+      "name": "Kling 4.5 Preview",
+      "provider": "Kuaishou",
+      "resolution": "1920x1080",
+      "durationSeconds": 5.04,
+      "nativeAudio": true,
+      "maxReferenceFrames": 2,
+      "failoverChain": ["kie"],
+      "prompt": "Sweeping crane shot revealing a lone hiker stepping onto a sunlit alpine mountain ridge above drifting valley clouds at golden hour, crisp wind and footsteps",
+      "url": "https://flying.tools/models/kling-4-5-preview"
+    },
+    {
+      "modelId": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "provider": "ByteDance",
+      "resolution": "1280x720",
+      "durationSeconds": 5.04,
+      "nativeAudio": true,
+      "maxReferenceFrames": 2,
+      "failoverChain": ["runware"],
+      "prompt": "Smooth orbital commercial shot around a matte cobalt ceramic vase on sunlit travertine as eucalyptus leaves sway softly in a warm breeze, natural studio ambient sound",
+      "url": "https://flying.tools/models/seedance-2-6-flash"
+    },
+    {
+      "modelId": "ltx-2.3",
+      "name": "LTX 2.3",
+      "provider": "Lightricks",
+      "resolution": "1920x1080",
+      "durationSeconds": 6.12,
+      "measuredLatencySeconds": 49.9,
+      "nativeAudio": true,
+      "maxReferenceFrames": 2,
+      "failoverChain": ["fal", "runware"],
+      "prompt": "Gentle slow-motion dolly across sunlit terracotta rooftops overlooking a calm Mediterranean harbor at late afternoon, distant waves and warm breeze",
+      "url": "https://flying.tools/models/ltx-2-3"
+    }
+  ],
+  "imageModels": [
+    {
+      "modelId": "flux-3-pro",
+      "name": "FLUX 3 Pro",
+      "provider": "Black Forest Labs",
+      "resolution": "1024x1024",
+      "measuredLatencySeconds": 17.4,
+      "maxReferences": 3,
+      "failoverChain": ["runware", "fal"],
+      "prompt": "85mm commercial still life of a frosted glass perfume flacon resting on wet black slate with crisp specular highlights, subtle condensation droplets, luxury editorial lighting",
+      "url": "https://flying.tools/models/flux-3-pro"
+    },
+    {
+      "modelId": "flux-3-klein",
+      "name": "FLUX 3 Klein",
+      "provider": "Black Forest Labs",
+      "resolution": "1024x1024",
+      "measuredLatencySeconds": 17.8,
+      "maxReferences": 3,
+      "failoverChain": ["runware", "fal"],
+      "prompt": "Minimalist commercial studio still life of a matte cobalt blue ceramic vase with dried eucalyptus branches resting on warm honed travertine stone, crisp directional afternoon sunlight",
+      "url": "https://flying.tools/models/flux-3-klein"
+    },
+    {
+      "modelId": "muse-image-2",
+      "name": "Muse Image 2",
+      "provider": "Meta",
+      "resolution": "1024x1024",
+      "measuredLatencySeconds": 17.1,
+      "maxReferences": 3,
+      "failoverChain": ["kie", "runware", "fal"],
+      "prompt": "Retro Mediterranean harbor travel poster featuring sunlit terracotta villas, turquoise fishing boats, and bold clean vintage typography reading 'FLYING AI' across the top sky, silkscreen print grain",
+      "url": "https://flying.tools/models/muse-image-2"
+    },
+    {
+      "modelId": "qwen-image-3-pro",
+      "name": "Qwen Image 3.0 Pro",
+      "provider": "Alibaba",
+      "resolution": "1024x1024",
+      "maxReferences": 3,
+      "failoverChain": ["kie", "runware", "fal"],
+      "prompt": "Minimalist specialty coffee shop poster printed on handmade cotton paper featuring clean bilingual typography reading 'MORNING BREW' and '晨间手冲' above a fine line-art pour-over dripper, warm editorial balance",
+      "url": "https://flying.tools/models/qwen-image-3-pro"
+    }
+  ]
+}
