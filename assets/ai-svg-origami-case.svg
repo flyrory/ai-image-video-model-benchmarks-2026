@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#FFFFFF" />
+  <g id="badge" fill="none" stroke="#0F172A" stroke-width="28">
+    <circle cx="512" cy="512" r="460" />
+  </g>
+  <g id="origami-crane">
+    <path id="raised-wing" fill="#1D4ED8" d="M190 212 539 503 595 757 286 512Z" />
+    <path id="right-wing" fill="#1D4ED8" d="M595 757 678 563 949 515Z" />
+    <path id="folded-body-and-neck" fill="#0F172A" d="M88 555 405 726 491 694 595 757 750 382 734 327 539 503C501 503 474 497 445 488L418 480Z" />
+    <path id="neck-front" fill="#F97316" d="M539 503 734 327 602 686 595 757 586 662Z" />
+    <path id="head-and-beak" fill="#F97316" d="M734 327 914 389 751 382C733 381 728 372 734 327Z" />
+    <path id="forward-wing" fill="#F97316" d="M87 555 403 482C426 474 440 482 453 498L578 660 595 757 550 663Z" />
+  </g>
+</svg>
